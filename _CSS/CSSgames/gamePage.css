@@ -5,7 +5,8 @@
     padding: 1vw;
 }
 
-.gamesCards {
+#gameCollectionCard,
+#carGameCard {
     background-color: lightgray;
     border: gray solid 5px;
 

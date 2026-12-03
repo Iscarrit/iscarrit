@@ -4,6 +4,19 @@ fetch("/navigate.html")
     .then((html) => {
         document.getElementById("nav").innerHTML = html;
 
+        // 横向滚动
+        const navigateScroll = document.getElementById("navigateScroll");
+
+        navigateScroll.addEventListener(
+            "wheel",
+            (event) => {
+                event.preventDefault();
+
+                navigateScroll.scrollLeft += event.deltaY * 0.22;
+            },
+            { passive: false },
+        );
+
         document.getElementById("mainPageBtn").onclick = () =>
             (location.href = "/");
         document.getElementById("universeBtn").onclick = () =>
