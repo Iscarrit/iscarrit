@@ -14,7 +14,6 @@
 
     background-color: lightgray;
     border: gray solid 7px;
-    user-select: none;
 }
 
 /* 主页按钮 */
@@ -89,14 +88,14 @@
 /* 其他按钮 */
 #navigateScroll button {
     display: flex;
-    flex: 0 0 100px;
+    flex: 0 0 18vh;
 
     justify-content: center;
     align-items: center;
 
-    width: 100px;
-    min-width: 100px;
     height: 15vh;
+    width: 30vh;
+    min-width: none;
 
     white-space: nowrap;
 }

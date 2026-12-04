@@ -12,7 +12,8 @@
     margin-bottom: 0.5vh;
 }
 
-#universePageCharactersTitle {
+#universePageCharactersTitle,
+#universePageUniversesTitle {
     text-align: left;
     margin-top: 2vh;
     margin-bottom: 1vh;
@@ -35,7 +36,7 @@
     margin-bottom: 0.5vh;
 }
 
-#universePage button {
+.universePageCharactersCards button {
     width: 8vw;
     height: 6vh;
 
@@ -59,4 +60,37 @@
 
     display: block;
     margin: 0 auto;
+
+    margin-top: 1vh;
+    margin-bottom: 1vh;
+}
+
+#universePageTags {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 1vw;
+    padding: 1vw;
+
+    margin-top: 1vh;
+    margin-bottom: 1vh;
+}
+
+.universePageTags {
+    width: 8vw;
+    height: 8vh;
+
+    background-color: lightgray;
+    border: gray solid 4px;
+
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+    margin: 1vh 0;
+
+    font-size: 125%;
+    font-weight: bold;
 }

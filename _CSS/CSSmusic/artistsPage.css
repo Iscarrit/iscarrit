@@ -45,11 +45,14 @@
 
     display: block;
     margin: 0 auto;
+
     margin-top: 1vh;
     margin-bottom: 1vh;
 }
 
-#musicArtistsPage button {
+#musicArtistsPageForeignCards button,
+#musicArtistsPageJapaneseCards button,
+#musicArtistsPageChineseCards button {
     width: 8vw;
     height: 6vh;
 
@@ -64,5 +67,35 @@
     margin: 1vh auto 1vh auto;
 
     font-size: 95%;
+    font-weight: bold;
+}
+
+#musicArtistsPageTags {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 1vw;
+    padding: 1vw;
+
+    margin-top: 1vh;
+    margin-bottom: 1vh;
+}
+
+.musicArtistsPageTags {
+    width: 8vw;
+    height: 8vh;
+
+    background-color: lightgray;
+    border: gray solid 4px;
+
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+    margin: 1vh 0;
+
+    font-size: 125%;
     font-weight: bold;
 }

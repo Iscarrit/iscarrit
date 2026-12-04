@@ -1,9 +1,10 @@
-html, body {
+html,
+body {
     margin: 0;
     padding: 0;
-    
+
     background-color: #eff6f5;
-    font-family: 'Lucida Console';
+    font-family: "Lucida Console";
 
     line-height: 1.5;
 }
@@ -13,6 +14,8 @@ button {
     border: none;
 
     cursor: crosshair;
+
+    user-select: none;
 }
 
 button:hover {

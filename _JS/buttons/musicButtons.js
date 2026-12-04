@@ -14,6 +14,26 @@ bindButton("artistsCardBtn", () => show("music/artists"));
 bindButton("derivativesCardBtn", () => show("music/derivatives"));
 bindButton("principlesCardBtn", () => show("music/principles"));
 
+bindButton("musicArtistsPageForeignTag", () =>
+    tagTo("musicArtistsPageForeignTitle"),
+);
+bindButton("musicArtistsPageJapaneseTag", () =>
+    tagTo("musicArtistsPageJapaneseTitle"),
+);
+bindButton("musicArtistsPageChineseTag", () =>
+    tagTo("musicArtistsPageChineseTitle"),
+);
+
+function tagTo(title) {
+    window.scrollTo({
+        top:
+            document.getElementById(title).getBoundingClientRect().top +
+            window.scrollY -
+            window.innerHeight * 0.2,
+        behavior: "smooth",
+    });
+}
+
 document
     .querySelectorAll('[id^="musicArtistsPageCard"][id$="Btn"]')
     .forEach((btn) => {
